@@ -38,3 +38,6 @@ The unittest suite supplies fake boto3, DynamoDB, and review responses; it does 
 - No automatic migration of old session-only records, which were never durable. The demo patient is no longer preloaded; create a fictional patient using the directory.
 - Current workflow supports admission, routine, PRN and recertification; IDG, F2F and physician workflows remain roadmap items. Historical comparisons are documentary, not eligibility determinations.
 - Existing public repository contains development configuration identifiers, not secret values; recommend making repository private separately with owner authorization.
+
+## Later draft updates
+See [Development status](DEVELOPMENT_STATUS.md) for the current development branch, additional workflows, updated package contents, transaction permissions and verification limits. The earlier known limitations above describe the initial build.

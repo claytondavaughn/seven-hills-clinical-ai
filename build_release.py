@@ -4,7 +4,7 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 import hashlib
 root=Path(__file__).resolve().parent
 out=root/'dist';out.mkdir(exist_ok=True)
-for name,files in [('seven-hills-lambda-v0.8.0.zip',['lambda_function.py','patient_store.py']),('seven-hills-web-v0.8.0.zip',['index.html','app.js'])]:
+for name,files in [('seven-hills-lambda-v0.8.0.zip',['lambda_function.py','patient_store.py','transcription.py']),('seven-hills-web-v0.8.0.zip',['index.html','app.js','workspace.css'])]:
     target=out/name
     with ZipFile(target,'w',compression=ZIP_DEFLATED) as z:
         for f in files:

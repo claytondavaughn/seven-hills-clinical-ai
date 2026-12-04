@@ -1,0 +1,9 @@
+:root{color-scheme:light;--ink:#18343e;--surface:#fff;--teal:#175f57;--line:#c8dbd7}
+body{font-size:16px} main{padding:clamp(12px,3vw,28px)} header{padding:28px max(5%,calc((100% - 1120px)/2));background:linear-gradient(110deg,#163942,#205650)}
+nav,.actions{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0} nav button{background:#e3efeb;color:#16433e;border:1px solid var(--line)} nav button[aria-pressed=true]{background:var(--teal);color:#fff}
+section,aside{border:1px solid #d8e5e4;padding:clamp(13px,2.1vw,24px);min-width:0} .layout > div{min-width:0}
+details{border:1px solid var(--line);border-radius:9px;margin:12px 0;padding:10px 12px;overflow-wrap:anywhere} summary{font-weight:650;cursor:pointer} details[open]>summary{margin-bottom:12px} details input,details textarea{max-width:100%}
+.eyebrow{font-weight:700;color:var(--teal);margin-top:0}.chart-history{background:#f6faf9}.workspace-status{font-weight:650}
+#status{position:sticky;top:0;z-index:2;background:#edf3f4;padding:8px 0;margin:8px 0;min-height:2em}
+:focus-visible{outline:3px solid #bb5307;outline-offset:3px} #result:empty{display:none} #result{margin-top:16px} #visit pre{overflow-wrap:anywhere} audio{max-width:100%}
+@media(max-width:480px){.fields{grid-template-columns:1fr}nav button{flex:1 0 128px} button{min-height:44px} .actions>*{flex:1 1 120px}}
